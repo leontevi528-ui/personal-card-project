@@ -1,0 +1,60 @@
+/* 1. Сброс стилей и центрирование страницы с помощью Flexbox */
+body {
+    margin: 0;
+    min-height: 100vh; /* Контейнер занимает всю высоту экрана */
+    background-color: #f0f0f0; /* Светлый фон */
+    font-family: Arial, sans-serif;
+
+    display: flex; /* Включаем Flexbox */
+    justify-content: center; /* Центрирование по горизонтали */
+    align-items: center; /* Центрирование по вертикали */
+}
+
+/* 2. Стили самой карточки */
+.card {
+    background-color: white; /* Белый фон карточки */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s; /* Для плавной смены темы */
+}
+
+/* 3. Стили элементов внутри карточки */
+h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.role {
+    color: #007bff; /* Синий цвет роли */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* СТИЛИ ДЛЯ ТЕМНОЙ ТЕМЫ - этот класс будет включать JS */
+.dark-theme {
+    background-color: #121212 !important; /* Очень темный фон для body */
+    color: #e0e0e0; /* Светлый текст */
+}
+
+.dark-theme .card {
+    background-color: #1f1f1f; /* Темный фон для карточки */
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme h1, 
+.dark-theme .role {
+    color: #bb86fc; /* Более светлые и яркие цвета для текста */
+}
